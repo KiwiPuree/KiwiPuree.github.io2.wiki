@@ -1,0 +1,1 @@
+Welcome to the KiwiPuree.github.io2 wiki! Where I put different DIY's every day on here for you to do. The first one i will do is Missoni shoes. what you'll need fabric markers and white canvas shoes. Step 1: Choose 5 colors. Step 2: Make your chevron pattern. Step 3 color them in. Step 4 Enjoy and rock your shoes.
